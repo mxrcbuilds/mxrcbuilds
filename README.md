@@ -49,7 +49,9 @@ Most of my ongoing development takes place in private repositories. Public proje
 
 ## Development activity
 
-My [GitHub contribution graph](https://github.com/mxrcbuilds#contributions) reflects eligible development activity. Some project source code is private.
+<img src="./assets/activity-2026.svg" alt="2026 GitHub activity: 586 total contributions, 547 commit contributions, 32 pull request contributions and 67 active days." width="100%" />
+
+My [GitHub contribution graph](https://github.com/mxrcbuilds#contributions) reflects eligible development activity. These snapshot totals were retrieved from GitHub on December 26, 2026, and may include private activity. No private repository details are shown.
 
 Read my [2026 year-in-review](./YEAR-IN-REVIEW.md) for a short account and project milestone recap.
 
